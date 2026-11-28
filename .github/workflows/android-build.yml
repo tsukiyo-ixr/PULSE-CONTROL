@@ -28,9 +28,9 @@ jobs:
           sdkmanager "platforms;android-35" "build-tools;35.0.0" "platform-tools"
 
       - name: Extract source
-        run: |
-          unzip -o PULSE_CONTROL_source.zip
-          test -f PULSE_CONTROL/app/build.gradle.kts
+  run: |
+    unzip -o PULSE_CONTROL_cloud_bundle.zip
+    test -f PULSE_CONTROL/app/build.gradle.kts
 
       - uses: gradle/actions/setup-gradle@v4
         with:
